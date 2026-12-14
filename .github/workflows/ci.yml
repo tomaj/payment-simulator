@@ -35,7 +35,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@5ce7e2e576dd15b63ab967b972e95cf477a3a6a0 # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: ${{ matrix.php }}
         extensions: mbstring, xml, openssl
@@ -114,7 +114,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@5ce7e2e576dd15b63ab967b972e95cf477a3a6a0 # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.4'
         extensions: mbstring, xml, openssl
@@ -137,7 +137,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@5ce7e2e576dd15b63ab967b972e95cf477a3a6a0 # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.4'
         extensions: mbstring, xml, openssl
@@ -160,7 +160,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@5ce7e2e576dd15b63ab967b972e95cf477a3a6a0 # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.4'
         extensions: mbstring, xml, openssl
@@ -183,7 +183,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@5ce7e2e576dd15b63ab967b972e95cf477a3a6a0 # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.4'
         extensions: mbstring, xml, openssl
